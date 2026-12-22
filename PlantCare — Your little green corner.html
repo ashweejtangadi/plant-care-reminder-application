@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)file:///home/student/Downloads/index(1).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlantCare — Your little green corner</title>
+<style>
+:root{--green:#245b43;--green2:#3f805d;--mint:#eaf4ed;--cream:#fbfaf5;--ink:#20352a;--muted:#718077;--line:#e3eae3;--white:#fff;--orange:#e9a65b}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,select{font:inherit}button{cursor:pointer;border:0}
+.layout{display:grid;grid-template-columns:245px 1fr;min-height:100vh}
+aside{background:#f1f6f0;border-right:1px solid var(--line);padding:28px 18px;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:11px;padding:0 12px 34px;font-size:20px;font-weight:800;letter-spacing:-.5px}.brand-icon{width:38px;height:38px;border-radius:13px;background:var(--green);color:white;display:grid;place-items:center;font-size:21px}
+.nav-label{font-size:10px;letter-spacing:1.6px;color:#91a096;font-weight:800;padding:0 13px 10px}
+nav{display:grid;gap:6px}.nav-btn{padding:12px 14px;border-radius:12px;text-align:left;color:#65756a;background:transparent;font-weight:600;display:flex;gap:12px;align-items:center}.nav-btn.active,.nav-btn:hover{background:white;color:var(--green);box-shadow:0 3px 14px #1b4a2910}.nav-btn span{width:20px;text-align:center;font-size:17px}
+.sidebar-tip{margin-top:auto;background:#e4efe5;border-radius:16px;padding:17px;color:var(--green)}.sidebar-tip strong{display:block;margin:7px 0 4px}.sidebar-tip small{color:#66806e}
+main{padding:34px clamp(20px,4vw,58px);max-width:1500px;width:100%;margin:auto}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}.eyebrow{color:var(--green2);font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}.topbar h1{font-size:30px;letter-spacing:-1px;margin:5px 0 0}.date-pill{background:white;border:1px solid var(--line);padding:10px 14px;border-radius:30px;color:var(--muted);font-size:13px}
+.welcome{background:var(--green);color:white;border-radius:22px;padding:30px 34px;display:flex;justify-content:space-between;align-items:center;overflow:hidden;position:relative;margin-bottom:24px}.welcome:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff22;border-radius:50%;right:7%;top:-135px;box-shadow:0 0 0 30px #ffffff09,0 0 0 60px #ffffff07}.welcome h2{font-size:25px;margin:4px 0 8px;letter-spacing:-.6px}.welcome p{margin:0;color:#d3e5d8}.welcome .leaf{font-size:76px;opacity:.9;z-index:1;margin-right:8%}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px}.stat{background:white;border:1px solid var(--line);border-radius:17px;padding:18px 20px}.stat-top{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.stat-icon{background:var(--mint);width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:17px}.stat strong{display:block;font-size:28px;margin-top:10px;letter-spacing:-1px}.stat small{color:var(--muted)}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:28px 0 15px}.section-head h2{font-size:19px;margin:0;letter-spacing:-.4px}.sub{color:var(--muted);font-size:13px;margin-top:3px}
+.primary{background:var(--green);color:white;padding:11px 16px;border-radius:11px;font-weight:700}.primary:hover{background:#194a34}.secondary{background:white;border:1px solid var(--line);color:var(--green);padding:10px 14px;border-radius:11px;font-weight:700}
+.plant-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.plant-card{background:white;border:1px solid var(--line);border-radius:17px;padding:15px;min-width:0}.plant-art{height:135px;border-radius:12px;background:linear-gradient(135deg,#e8f2e7,#d5e7d6);display:grid;place-items:center;font-size:62px;position:relative}.plant-art:after{content:"";position:absolute;width:70px;height:10px;background:#b7d2b8;border-radius:50%;bottom:17px;filter:blur(8px)}.plant-card h3{margin:13px 0 0;font-size:16px}.plant-kind{color:var(--muted);font-size:12px}.plant-meta{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tag{background:#f0f6f0;color:#4c7659;padding:5px 8px;border-radius:7px;font-size:11px;font-weight:700}.tag.due{background:#fff3e5;color:#a96a25}.card-foot{border-top:1px solid var(--line);padding-top:11px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.text-btn{background:transparent;color:var(--green);font-weight:700;padding:4px}
+.panel{background:white;border:1px solid var(--line);border-radius:17px;padding:20px}.task-list{display:grid;gap:10px}.task{display:flex;align-items:center;gap:13px;padding:12px;border:1px solid var(--line);border-radius:12px}.task-icon{width:39px;height:39px;border-radius:12px;background:var(--mint);display:grid;place-items:center;font-size:18px}.task-info{flex:1}.task-info strong{display:block;font-size:13px}.task-info small{color:var(--muted)}.task-time{font-size:12px;color:var(--muted)}
+.empty{padding:34px;text-align:center;color:var(--muted);background:white;border:1px dashed #cbd9cd;border-radius:15px}.empty div{font-size:34px;margin-bottom:7px}
+.view{display:none}.view.active{display:block}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:var(--muted);font-weight:700}.field input,.field select{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus{border-color:var(--green2)}.form-actions{display:flex;gap:9px;justify-content:flex-end;margin-top:18px}
+.modal-backdrop{display:none;position:fixed;inset:0;background:#14251db3;z-index:5;align-items:center;justify-content:center;padding:16px}.modal-backdrop.show{display:flex}.modal{background:var(--cream);border-radius:20px;padding:24px;width:min(520px,100%);max-height:90vh;overflow:auto}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.modal-head h2{margin:0}.close{background:#eaf1ea;border-radius:9px;width:34px;height:34px;font-size:20px;color:var(--green)}
+.guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.guide{padding:19px;background:white;border:1px solid var(--line);border-radius:15px}.guide .emoji{font-size:28px}.guide h3{margin:8px 0 4px}.guide p{margin:0;color:var(--muted);font-size:13px}
+.calendar-list{display:grid;gap:10px}.calendar-row{display:grid;grid-template-columns:65px 1fr auto;align-items:center;gap:12px;padding:13px;border-bottom:1px solid var(--line)}.calendar-date{font-weight:800;color:var(--green)}.calendar-row small{color:var(--muted)}
+.toast{position:fixed;bottom:22px;right:22px;background:#203d2c;color:white;padding:13px 18px;border-radius:12px;box-shadow:0 8px 30px #0002;display:none;z-index:9}.toast.show{display:block}
+footer{color:#9aa69d;font-size:12px;text-align:center;margin:40px 0 8px}
+@media(max-width:950px){.layout{grid-template-columns:1fr}aside{padding:12px 14px;position:sticky;top:0;z-index:3;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:0 7px 10px}.nav-label,.sidebar-tip{display:none}nav{display:flex;overflow-x:auto}.nav-btn{white-space:nowrap;padding:9px 12px}.nav-btn span{width:auto}main{padding:23px 18px}.plant-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.topbar h1{font-size:24px}.date-pill{display:none}.welcome{padding:23px}.welcome .leaf{font-size:50px;margin-right:0}.welcome h2{font-size:21px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:23px}.stat-top{font-size:11px}.stat-icon{width:29px;height:29px}.plant-grid,.guide-grid{grid-template-columns:1fr 1fr}.plant-art{height:105px;font-size:48px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.calendar-row{grid-template-columns:52px 1fr}.calendar-row .tag{grid-column:2}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <div class="brand"><div class="brand-icon">🌱</div>PlantCare</div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav>
+    <button class="nav-btn active" data-view="dashboard"><span>⌂</span> Overview</button>
+    <button class="nav-btn" data-view="plants"><span>🪴</span> My Plants</button>
+    <button class="nav-btn" data-view="calendar"><span>▦</span> Care Calendar</button>
+    <button class="nav-btn" data-view="guide"><span>✿</span> Care Guide</button>
+  </nav>
+  <div class="sidebar-tip"><div style="font-size:24px">🌿</div><strong>A little care goes a long way.</strong><small>Healthy plants, happier spaces.</small></div>
+</aside>
+<main>
+  <div class="topbar"><div><div class="eyebrow">YOUR PERSONAL PLANT ASSISTANT</div><h1 id="pageTitle">Good day, plant parent!</h1></div><div class="date-pill" id="todayLabel">Tue, Dec 22, 2026</div></div>
+
+  <section class="view active" id="dashboard">
+    <div class="welcome"><div><div class="eyebrow" style="color:#b9d9c2">GROW SOMETHING GOOD</div><h2>Your little green corner 🌿</h2><p>Keep your plants happy, one reminder at a time.</p></div><div class="leaf">🪴</div></div>
+    <div class="stats">
+      <div class="stat"><div class="stat-top">Total plants <span class="stat-icon">🪴</span></div><strong id="totalPlants">0</strong><small>In your collection</small></div>
+      <div class="stat"><div class="stat-top">Care tasks today <span class="stat-icon">☀️</span></div><strong id="todayTasks">0</strong><small>Tasks to take care of</small></div>
+      <div class="stat"><div class="stat-top">Needs attention <span class="stat-icon">💧</span></div><strong id="overdueTasks">0</strong><small>Overdue care tasks</small></div>
+    </div>
+    <div class="section-head"><div><h2>Your plant family</h2><div class="sub">A quick look at your growing collection</div></div><button class="primary" onclick="openPlantModal()">＋ Add plant</button></div>
+    <div id="dashboardPlants" class="plant-grid"><div class="empty" style="grid-column:1/-1"><div>🌱</div><strong>Your plant family starts here</strong><p>Add your first plant to begin tracking its care.</p><button class="primary" onclick="openPlantModal()">＋ Add your first plant</button></div></div>
+    <div class="section-head"><div><h2>Upcoming care</h2><div class="sub">What your plants need next</div></div><button class="secondary" onclick="showView('calendar')">View calendar →</button></div>
+    <div class="panel"><div id="upcomingTasks" class="task-list"><div class="empty"><div>✨</div><strong>All clear!</strong><p>Add plants to see their care schedule here.</p></div></div></div>
+  </section>
+
+  <section class="view" id="plants">
+    <div class="section-head" style="margin-top:0"><div><h2>My Plants</h2><div class="sub">Manage your green companions</div></div><button class="primary" onclick="openPlantModal()">＋ Add plant</button></div>
+    <div id="allPlants" class="plant-grid"><div class="empty" style="grid-column:1/-1"><div>🪴</div><strong>No plants yet</strong><p>Add a plant to start your collection.</p></div></div>
+  </section>
+
+  <section class="view" id="calendar">
+    <div class="section-head" style="margin-top:0"><div><h2>Care Calendar</h2><div class="sub">Your upcoming watering and care schedule</div></div><button class="secondary" onclick="enableNotifications()">🔔 Enable notifications</button></div>
+    <div class="panel"><div id="calendarTasks" class="calendar-list"><div class="empty"><div>📅</div><strong>Your calendar is empty</strong><p>Add a plant to create care reminders.</p></div></div></div>
+  </section>
+
+  <section class="view" id="guide">
+    <div class="section-head" style="margin-top:0"><div><h2>Plant Care Guide</h2><div class="sub">A few simple habits for thriving plants</div></div></div>
+    <div class="guide-grid">
+      <div class="guide"><div class="emoji">💧</div><h3>Water wisely</h3><p>Check the soil before watering. Many houseplants prefer the top layer of soil to dry slightly between waterings.</p></div>
+      <div class="guide"><div class="emoji">☀️</div><h3>Find the right light</h3><p>Learn whether your plant prefers bright indirect light, direct sun, or a shadier spot.</p></div>
+      <div class="guide"><div class="emoji">🌱</div><h3>Feed seasonally</h3><p>Follow the fertilizer label and avoid overfeeding. Many plants need less fertilizer in cooler, darker months.</p></div>
+      <div class="guide"><div class="emoji">🍃</div><h3>Check the leaves</h3><p>Look for yellowing, spots, pests, or drooping. Catching changes early makes care easier.</p></div>
+      <div class="guide"><div class="emoji">🪴</div><h3>Give room to grow</h3><p>Repot when roots outgrow the pot, using a container with drainage holes and suitable potting mix.</p></div>
+      <div class="guide"><div class="emoji">🧽</div><h3>Keep leaves clean</h3><p>Gently wipe dust from broad leaves so they can make the most of available light.</p></div>
+    </div>
+  </section>
+  <footer>Made with 🌱 for your growing space · Your plant data stays in this browser</footer>
+</main>
+</div>
+
+<div class="modal-backdrop" id="plantModal">
+ <div class="modal">
+  <div class="modal-head"><h2 id="modalTitle">Add a plant</h2><button class="close" onclick="closePlantModal()">×</button></div>
+  <form id="plantForm">
+   <input type="hidden" id="plantId">
+   <div class="form-grid">
+    <div class="field full"><label>Plant name</label><input id="plantName" placeholder="e.g. Monstera" required="" maxlength="40"></div>
+    <div class="field"><label>Plant type</label><select id="plantType"><option>Indoor plant</option><option>Outdoor plant</option><option>Succulent</option><option>Herb</option><option>Flowering plant</option></select></div>
+    <div class="field"><label>Choose an icon</label><select id="plantEmoji"><option>🪴</option><option>🌵</option><option>🌿</option><option>🌻</option><option>🌸</option><option>🌱</option><option>🍀</option><option>🌳</option><option>🌷</option></select></div>
+    <div class="field"><label>Water every (days)</label><input id="waterDays" type="number" min="1" max="90" value="7" required=""></div>
+    <div class="field"><label>Last watered</label><input id="lastWatered" type="date" required=""></div>
+    <div class="field"><label>Fertilizer every (days)</label><input id="feedDays" type="number" min="0" max="365" value="30"><small style="color:var(--muted)">Enter 0 to skip fertilizer reminders.</small></div>
+    <div class="field"><label>Last fertilized</label><input id="lastFed" type="date"></div>
+   </div>
+   <div class="form-actions"><button type="button" class="secondary" onclick="closePlantModal()">Cancel</button><button class="primary" type="submit">Save plant</button></div>
+  </form>
+ </div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const $=id=>document.getElementById(id);
+const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
+const iso=d=>{const x=new Date(d);return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`};
+const parse=s=>{if(!s)return today();const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const addDays=(s,n)=>{let d=parse(s);d.setDate(d.getDate()+Number(n));return iso(d)};
+const diff=(a,b)=>Math.round((parse(a)-parse(b))/86400000);
+const fmt=s=>parse(s).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'});
+let plants=JSON.parse(localStorage.getItem('plantcare-plants')||'[]');
+let notified=new Set(JSON.parse(sessionStorage.getItem('plantcare-notified')||'[]'));
+function save(){localStorage.setItem('plantcare-plants',JSON.stringify(plants));render()}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function tasksFor(p){let a=[];let water=addDays(p.lastWatered,p.waterDays);a.push({plant:p,kind:'Watering',emoji:'💧',date:water});if(Number(p.feedDays)>0&&p.lastFed){a.push({plant:p,kind:'Fertilizer',emoji:'🌱',date:addDays(p.lastFed,p.feedDays)})}return a}
+function allTasks(){return plants.flatMap(tasksFor).sort((a,b)=>a.date.localeCompare(b.date))}
+function dueLabel(date){let n=diff(date,iso(today()));return n<0?`${Math.abs(n)} day${Math.abs(n)===1?'':'s'} overdue`:n===0?'Due today':`In ${n} day${n===1?'':'s'}`}
+function plantCard(p){let ts=tasksFor(p).sort((a,b)=>a.date.localeCompare(b.date));let next=ts[0];return `<article class="plant-card"><div class="plant-art">${p.emoji||'🪴'}</div><h3>${esc(p.name)}</h3><div class="plant-kind">${esc(p.type)}</div><div class="plant-meta"><span class="tag ${diff(next.date,iso(today()))<=0?'due':''}">${next.emoji} ${next.kind}: ${dueLabel(next.date)}</span></div><div class="card-foot"><span>Water every ${p.waterDays} days</span><span><button class="text-btn" onclick="editPlant('${p.id}')">Edit</button><button class="text-btn" onclick="deletePlant('${p.id}')">Delete</button></span></div></article>`}
+function taskRow(t){return `<div class="task"><div class="task-icon">${t.emoji}</div><div class="task-info"><strong>${esc(t.plant.name)} · ${t.kind}</strong><small>${fmt(t.date)}</small></div><span class="tag ${diff(t.date,iso(today()))<=0?'due':''}">${dueLabel(t.date)}</span><button class="text-btn" title="Mark as done" onclick="completeTask('${t.plant.id}','${t.kind}')">✓</button></div>`}
+function render(){
+ $('totalPlants').textContent=plants.length;
+ const tasks=allTasks(),todayStr=iso(today());
+ $('todayTasks').textContent=tasks.filter(t=>t.date<=todayStr).length;
+ $('overdueTasks').textContent=tasks.filter(t=>t.date<todayStr).length;
+ $('dashboardPlants').innerHTML=plants.slice(0,3).map(plantCard).join('')||`<div class="empty" style="grid-column:1/-1"><div>🌱</div><strong>Your plant family starts here</strong><p>Add your first plant to begin tracking its care.</p><button class="primary" onclick="openPlantModal()">＋ Add your first plant</button></div>`;
+ $('allPlants').innerHTML=plants.map(plantCard).join('')||`<div class="empty" style="grid-column:1/-1"><div>🪴</div><strong>No plants yet</strong><p>Add a plant to start your collection.</p></div>`;
+ $('upcomingTasks').innerHTML=tasks.slice(0,5).map(taskRow).join('')||`<div class="empty"><div>✨</div><strong>All clear!</strong><p>Add plants to see their care schedule here.</p></div>`;
+ $('calendarTasks').innerHTML=tasks.map(t=>`<div class="calendar-row"><div class="calendar-date">${fmt(t.date).split(' ')[0]}<br><small>${fmt(t.date).split(' ').slice(1).join(' ')}</small></div><div><strong>${t.emoji} ${esc(t.plant.name)} · ${t.kind}</strong><br><small>${dueLabel(t.date)}</small></div><span class="tag ${diff(t.date,todayStr)<=0?'due':''}">${t.kind}</span></div>`).join('')||`<div class="empty"><div>📅</div><strong>Your calendar is empty</strong><p>Add a plant to create care reminders.</p></div>`;
+}
+function showView(v){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===v));document.querySelectorAll('.nav-btn').forEach(x=>x.classList.toggle('active',x.dataset.view===v));$('pageTitle').textContent=({dashboard:'Good day, plant parent!',plants:'Your plant family',calendar:'Care schedule',guide:'Grow with confidence'})[v];}
+document.querySelectorAll('.nav-btn').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
+function openPlantModal(p){$('plantForm').reset();$('plantId').value=p?.id||'';$('modalTitle').textContent=p?'Edit plant':'Add a plant';$('plantName').value=p?.name||'';$('plantType').value=p?.type||'Indoor plant';$('plantEmoji').value=p?.emoji||'🪴';$('waterDays').value=p?.waterDays||7;$('lastWatered').value=p?.lastWatered||iso(today());$('feedDays').value=p?.feedDays??30;$('lastFed').value=p?.lastFed||iso(today());$('plantModal').classList.add('show')}
+function closePlantModal(){$('plantModal').classList.remove('show')}
+function editPlant(id){let p=plants.find(x=>x.id===id);if(p)openPlantModal(p)}
+function deletePlant(id){let p=plants.find(x=>x.id===id);if(p&&confirm(`Remove ${p.name} from your plants?`)){plants=plants.filter(x=>x.id!==id);save();toast('Plant removed.')}}
+$('plantForm').addEventListener('submit',e=>{e.preventDefault();let id=$('plantId').value;let p={id:id||crypto.randomUUID(),name:$('plantName').value.trim(),type:$('plantType').value,emoji:$('plantEmoji').value,waterDays:Number($('waterDays').value),lastWatered:$('lastWatered').value,feedDays:Number($('feedDays').value),lastFed:$('lastFed').value||iso(today())};if(id)plants=plants.map(x=>x.id===id?p:x);else plants.push(p);save();closePlantModal();toast(id?'Plant updated!':'Plant added! 🌱')});
+function completeTask(id,kind){let p=plants.find(x=>x.id===id);if(!p)return;if(kind==='Watering')p.lastWatered=iso(today());else p.lastFed=iso(today());save();toast(`${p.name}: ${kind.toLowerCase()} marked complete!`)}
+function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2600)}
+function enableNotifications(){if(!('Notification'in window)){toast('Notifications are not supported in this browser.');return}Notification.requestPermission().then(p=>toast(p==='granted'?'Notifications enabled. Keep this page open for reminders.':'Notification permission was not granted.'))}
+function checkNotifications(){if(!('Notification'in window)||Notification.permission!=='granted')return;let now=iso(today());allTasks().filter(t=>t.date<=now).forEach(t=>{let k=t.plant.id+t.kind+t.date;if(!notified.has(k)){new Notification(`${t.kind} reminder for ${t.plant.name}`,{body:t.date<now?'This care task is overdue.':'Your plant is due for care today.'});notified.add(k)}});sessionStorage.setItem('plantcare-notified',JSON.stringify([...notified]))}
+$('todayLabel').textContent=today().toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+render();checkNotifications();setInterval(checkNotifications,60000);
+</script>
+
+</body></html>
